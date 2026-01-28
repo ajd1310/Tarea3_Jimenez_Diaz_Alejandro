@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_episodios">
+
+    <fragment
+        android:id="@+id/nav_episodios"
+        android:name="dam.pmdm.tarea3.EpisodiosFragment"
+        android:label="@string/menu_episodios"
+        tools:layout="@layout/fragment_episodios">
+        <action
+            android:id="@+id/action_episodios_to_detalle"
+            app:destination="@id/nav_detalle" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_estadisticas"
+        android:name="dam.pmdm.tarea3.EstadisticasFragment"
+        android:label="@string/menu_estadisticas"
+        tools:layout="@layout/fragment_estadisticas" />
+
+    <fragment
+        android:id="@+id/nav_ajustes"
+        android:name="dam.pmdm.tarea3.AjustesFragment"
+        android:label="@string/menu_ajustes"
+        tools:layout="@layout/fragment_ajustes" />
+
+    <fragment
+        android:id="@+id/nav_acerca_de"
+        android:name="dam.pmdm.tarea3.AcercaDeFragment"
+        android:label="@string/menu_acerca_de"
+        tools:layout="@layout/fragment_acerca_de" />
+
+    <fragment
+        android:id="@+id/nav_detalle"
+        android:name="dam.pmdm.tarea3.DetalleFragment"
+        android:label="@string/title_detalle"
+        tools:layout="@layout/fragment_detalle" />
+
+</navigation>

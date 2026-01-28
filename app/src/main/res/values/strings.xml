@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Rick and Morty</string>
+
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_btn_ingresar">Iniciar sesión</string>
+    <string name="login_register_link">Registrarse</string>
+    <string name="login_error_empty_fields">Rellena todos los campos, por favor</string>
+    <string name="login_success_welcome">¡Bienvenido!</string>
+    <string name="login_error_failed">Error al iniciar sesión</string>
+
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+    <string name="header_email_default">usuario@desconocido.com</string>
+    <string name="header_avatar_description">Avatar del usuario</string>
+
+    <string name="register_name_hint">Nombre</string>
+    <string name="register_btn_back_to_login">Volver a login</string>
+    <string name="register_error_fields">Por favor, completa todos los campos</string>
+    <string name="register_success">Usuario creado correctamente</string>
+    <string name="register_error_generic">Error en el registro</string>
+    <string name="register_error_password_short">La contraseña debe tener al menos 6 caracteres</string>
+
+    <string name="about_title">Acerca de</string>
+    <string name="about_developed_by">Desarrollado por:</string>
+    <string name="about_dev_name">Alejandro Jiménez Díaz</string>
+    <string name="about_version">Versión: 1.0.0</string>
+
+    <string name="ajustes_title">Preferencias</string>
+    <string name="ajustes_idioma">Cambiar a Inglés</string>
+    <string name="ajustes_logout">Cerrar Sesión</string>
+    <string name="ajustes_logout_confirmation">Sesión cerrada con éxito</string>
+
+    <string name="detalle_placeholder_name">Cargando nombre…</string>
+    <string name="detalle_info_format">%1$s | %2$s</string>
+    <string name="detalle_visto">Marcar como visto</string>
+    <string name="detalle_personajes_label">Personajes que aparecen</string>
+    <string name="detalle_toast_visto">Episodio marcado como visto</string>
+    <string name="detalle_toast_no_visto">Episodio marcado como pendiente</string>
+    <string name="detalle_desconocido">Desconocido</string>
+    <string name="title_detalle">Detalles del Episodio</string>
+
+    <string name="filter_all">Todos</string>
+    <string name="filter_watched">Vistos</string>
+    <string name="error_api_response">Error en la respuesta de la API</string>
+    <string name="error_connection_prefix">Error de conexión: %1$s</string>
+    <string name="error_firebase_load">Error al cargar datos de Firebase</string>
+
+    <string name="stats_title">Tu Progreso</string>
+    <string name="stats_loading">Cargando estadísticas…</string>
+    <string name="stats_summary">Has visto %1$d de %2$d episodios.\n¡Te falta el %3$d%%!</string>
+    <string name="stats_label_vistos">Vistos</string>
+    <string name="stats_label_pendientes">Pendientes</string>
+    <string name="stats_center_text">Rick &amp; Morty</string>
+
+    <string name="desc_icono_visto">Indicador de estado visto</string>
+    <string name="placeholder_code">S00E00</string>
+    <string name="placeholder_episode_name">Nombre del episodio</string>
+    <string name="placeholder_date">00/00/0000</string>
+
+    <string name="menu_episodios">Episodios</string>
+    <string name="menu_estadisticas">Estadísticas</string>
+    <string name="menu_ajustes">Ajustes</string>
+    <string name="menu_acerca_de">Acerca de</string>
+
+    <string name="action_bulk_watched">Marcar seleccionados como vistos</string>
+    <string name="toast_bulk_success">Se han actualizado %1$d episodios</string>
+</resources>
