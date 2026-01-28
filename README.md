@@ -1,15 +1,15 @@
-# 🛸 Rick & Morty: Multiverse Tracker
+# Rick & Morty: Multiverse Tracker
 
 ![Android](https://img.shields.io/badge/Platform-Android-brightgreen.svg)
 ![Kotlin](https://img.shields.io/badge/Language-Kotlin-blue.svg)
 ![Firebase](https://img.shields.io/badge/Backend-Firebase-orange.svg)
 
-## 📝 Introducción
+## Introducción
 **Multiverse Tracker** es una aplicación Android nativa diseñada para los fans de la serie *Rick & Morty*. El propósito principal es permitir a los usuarios explorar todos los episodios de la serie, consultar información detallada sobre los personajes que aparecen en cada uno y llevar un control personalizado de los episodios que ya han visto, sincronizando esta información en la nube en tiempo real mediante Firebase.
 
 ---
 
-## ✨ Características Principales
+## Características Principales
 
 * **Autenticación Segura:** Sistema de registro e inicio de sesión gestionado por **Firebase Auth**. Incluye persistencia de sesión (Auto-login) para mejorar la experiencia de usuario.
 * **Listado de Episodios:** Consumo de datos en tiempo real desde la API oficial de *Rick & Morty* utilizando **Retrofit**.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 * **Lenguaje:** Kotlin.
 * **Backend:** * **Firebase Authentication:** Gestión de cuentas de usuario.
@@ -39,7 +39,7 @@
 
 ---
 
-## 🚀 Instrucciones de Uso
+## Instrucciones de Uso
 
 ### Requisitos Previos
 * Android Studio Ladybug (2024.2.1) o superior.
@@ -49,7 +49,7 @@
 ### Instalación y Configuración
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/tu-usuario/nombre-del-repo.git](https://github.com/tu-usuario/nombre-del-repo.git)
+    git clone [https://github.com/ajd1310/Tarea3_Jimenez_Diaz_Alejandro.git]
     ```
 2.  **Configurar Firebase:**
     * Crea un nuevo proyecto en Firebase Console.
@@ -63,7 +63,7 @@
 
 ---
 
-## 🧠 Conclusiones del Desarrollador
+## Conclusiones del Desarrollador
 
 ### Aprendizajes
 * Implementación de **selección múltiple** en un RecyclerView mediante lambdas y callbacks entre Adaptador y Fragmento.
